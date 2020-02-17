@@ -1,3 +1,3 @@
-* [https://www.udemy.com/course/docker-mastery/?couponCode=JAN20C1 | Docker Mastery], an excellent good value course going from beginner to intermediate. If the coupon code has expired try https://www.bretfisher.com/courses/
+* [[Docker Mastery | https://www.udemy.com/course/docker-mastery/?couponCode=JAN20C1]], an excellent good value course going from beginner to intermediate. If the coupon code has expired try https://www.bretfisher.com/courses/
 
-* [https://youtu.be/xsjSadjKXns|Docker for Novices], an LCA talk by Alec
+* [[Docker for Novices | https://youtu.be/xsjSadjKXns]], an LCA talk by Alec
