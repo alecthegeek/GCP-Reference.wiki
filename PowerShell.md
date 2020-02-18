@@ -1,1 +1,1 @@
-[[windows-Powershell Programmer's Guide | https://docs.microsoft.com/en-us/powershell/scripting/developer/prog-guide/windows-powershell-programmer-s-guide?view=powershell-7
+* [[windows-Powershell Programmer's Guide | https://docs.microsoft.com/en-us/powershell/scripting/developer/prog-guide/windows-powershell-programmer-s-guide]]
